@@ -4,7 +4,9 @@
     "lint:fix": "prettier */*.js \"*/**/*{.js,.ts}\" -w",
     "lint": "prettier */*.js \"*/**/*{.js,.ts}\" --check",
     "deploy:devnet": "ts-node scripts/deploy-devnet.ts",
+    "deploy:mainnet": "ts-node scripts/deploy-mainnet.ts",
     "verify:devnet": "ts-node scripts/verify-devnet.ts",
+    "verify:mainnet": "ts-node scripts/verify-mainnet.ts",
     "attach-metadata": "ts-node scripts/attach-metadata.ts",
     "create-token": "ts-node scripts/create-token-with-metadata.ts"
   },

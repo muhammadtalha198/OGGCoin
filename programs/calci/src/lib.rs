@@ -1,7 +1,7 @@
 use anchor_lang::prelude::*;
 use anchor_spl::token::{self, Mint, MintTo, Token, TokenAccount};
 
-declare_id!("DGenjdsqRc7grLZhfvLe8XJNVUqW2qAe6GNNknEXWkPS");
+declare_id!("5VijcQv7Kykjg7LhvpbyA9e31zg7MA1e51K5s9Ht1ooh");
 
 // ============================================================
 //  OGGCOIN ($OGG) — Solana Anchor Program v1.0

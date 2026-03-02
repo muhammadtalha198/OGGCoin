@@ -39,7 +39,7 @@ async function main() {
 
   // Load program
   const idl = JSON.parse(fs.readFileSync(path.join(__dirname, "../target/idl/oggcoin.json"), "utf8"));
-  const programId = new PublicKey("DGenjdsqRc7grLZhfvLe8XJNVUqW2qAe6GNNknEXWkPS");
+  const programId = new PublicKey("5VijcQv7Kykjg7LhvpbyA9e31zg7MA1e51K5s9Ht1ooh");
   const program = new anchor.Program(idl as anchor.Idl, provider) as anchor.Program<anchor.Idl>;
 
   // Get mint address from environment variable

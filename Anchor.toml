@@ -7,13 +7,16 @@ resolution = true
 skip-lint = false
 
 [programs.localnet]
-calci = "DGenjdsqRc7grLZhfvLe8XJNVUqW2qAe6GNNknEXWkPS"
+calci = "5VijcQv7Kykjg7LhvpbyA9e31zg7MA1e51K5s9Ht1ooh"
+
+[programs.mainnet]
+calci = "5VijcQv7Kykjg7LhvpbyA9e31zg7MA1e51K5s9Ht1ooh"
 
 [registry]
 url = "https://api.apr.dev"
 
 [provider]
-cluster = "localnet"
+cluster = "mainnet"
 wallet = "~/.config/solana/id.json"
 
 [scripts]

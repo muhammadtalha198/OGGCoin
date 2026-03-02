@@ -18,7 +18,7 @@ async function main() {
   const walletPath = path.join(process.env.HOME || "~", ".config/solana/id.json");
   const secretKey = JSON.parse(fs.readFileSync(walletPath, "utf8"));
 
-  const umi = createUmi("https://api.devnet.solana.com")
+  const umi = createUmi("https://api.mainnet-beta.solana.com")
     .use(mplTokenMetadata());
 
   const keypair = umi.eddsa.createKeypairFromSecretKey(new Uint8Array(secretKey));
@@ -33,7 +33,7 @@ async function main() {
     mint,
     name: "Oggcoin",
     symbol: "OGG",
-    uri: "https://salmon-changing-termite-215.mypinata.cloud/ipfs/bafkreigu4tj2k66umyrvedgltyzf6wny3irb6or7ioiszd6434xc2rn5dq",
+    uri: "https://salmon-changing-termite-215.mypinata.cloud/ipfs/bafkreibg6irdseps4idpt5dm3m4m77zys4ozxcd26bxp56utirngnezoh4",
     sellerFeeBasisPoints: percentAmount(0),
     decimals: 9,
     isMutable: true,
